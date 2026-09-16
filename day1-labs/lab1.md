@@ -56,14 +56,14 @@ In this lab we'll work with the `ip a`, `ip neigh`, and `ping` commands. These a
 
    ```console
    ❯ ip neigh
-   10.42.0.1 dev enp4s0 lladdr 90:ec:77:98:72:75 REACHABLE 
+   10.0.2.1 dev enp4s0 lladdr 90:ec:77:98:72:75 REACHABLE 
    192.168.41.1 dev wlo1 lladdr 30:b5:c2:b2:59:e6 REACHABLE 
-   10.42.0.11 dev enp4s0 FAILED 
+   10.0.2.11 dev enp4s0 FAILED 
    ```
 
-   You can see that this particular system can connect to other systems on two LANs: 10.42.0.1 and 192.168.41.1. They are considered to be REACHABLE meaning that we have made a recent connection to them (often happens behind the scenes). 
+   You can see that this particular system can connect to other systems on two LANs: 10.0.2.1 and 192.168.41.1. They are considered to be REACHABLE meaning that we have made a recent connection to them (often happens behind the scenes). 
 
-   There is also a connection that FAILED. That is to 10.42.0.11. My system has connected to that in the past, but currently that system is not powered on so we do not get connectivity right now. 
+   There is also a connection that FAILED. That is to 10.0.2.11. My system has connected to that in the past, but currently that system is not powered on so we do not get connectivity right now. 
 
    > Note: You could shorten this command to `ip n` if you wish to! Abbreviate whenever possible!
 
@@ -79,14 +79,14 @@ In this portion of the lab we will work with the `ip route`, `traceroute`, and `
 
    ```console
    ❯ ip route
-   default via 10.42.0.1 dev enp4s0 proto static metric 80 
-   10.42.0.0/16 dev enp4s0 proto kernel scope link src 10.42.0.240 metric 80 
+   default via 10.0.2.1 dev enp4s0 proto static metric 80 
+   10.0.2.0/24 dev enp4s0 proto kernel scope link src 10.0.2.51 metric 80 
    ```
 
    This shows us several things, most importantly:
    
-   - The default gateway for the main connection: 10.42.0.1.
-   - The network that we are a part of: 10.42.0.0/16.
+   - The default gateway for the main connection: 10.0.2.1.
+   - The network that we are a part of: 10.0.2.0/24.
    - The metric (in this case 80) which defines which network interface will be accessed first. The lower the number, the higher the priority for networking.
 
    > Note: You can shorten this command to `ip r`.
@@ -94,7 +94,7 @@ In this portion of the lab we will work with the `ip route`, `traceroute`, and `
    ---   
    **Optional:** 
    
-   *We could remove the gateway with the command `ip r delete default` and add one back with, for example: `ip r add default via 10.42.0.1`.* But use with caution!!
+   *We could remove the gateway with the command `ip r delete default` and add one back with, for example: `ip r add default via 10.0.2.1`.* But use with caution!!
 
 2. Try the `traceroute`, `tracepath` and `mtr` commands. For example:
 
