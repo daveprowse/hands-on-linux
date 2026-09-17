@@ -112,7 +112,7 @@ In this portion of the lab we will work with the `ip route`, `traceroute`, and `
 
    > Note: To get `tracepath` on Debian, install it: `sudo apt install iputils-tracepath`.
    
-   > To get `mtr` on Debian, install it with either: `sudo apt install mtr-tiny` (preferred terminal version) or `sudo apt install mtr` (GUI version). 
+   > To get `mtr` (*My Traceroute*) on Debian, install it with either: `sudo apt install mtr-tiny` (preferred terminal version) or `sudo apt install mtr` (GUI version). 
 
    Each of these shows the path to a final destination, measured in hops. Each hop is essentially another router (or network) that your connection is crossing. `mtr` gives the added benefit of running in a separate continuous shell and combines tracing and pinging together. 
    
@@ -243,7 +243,13 @@ At the beginning of the results we see "enp1s0: connected to "Wired connection 1
 
 	At that point you should see the new IP address listed when you run the `nmcli` command. 
 
-- Remove the static IP address
+- Change the IP address back:
+
+   ```
+   nmcli connection modify "Wired connection 1" ipv4.method manual ipv4.address 10.0.2.152/24
+   ```
+
+- Or... Remove the static IP address (if you now have two addresses)
 
 	Type the following command:
    
@@ -252,6 +258,8 @@ At the beginning of the results we see "enp1s0: connected to "Wired connection 1
    ```
 
    Be sure to add the dash (`-`) before ipv4, and type in an appropriate IP address based on your configuration. Down and up the interface and you should see the results with the nmcli command. 
+
+- Activate the network interface card.
 
 > Note: In many cases, you only need to "up" (or activate) the network interface without downing it first.
 
@@ -513,7 +521,7 @@ There is an extra lab that makes use of `iperf` to check network performance. Se
 
 **Basic System Auditing**
 
-See [appendix-X1-basic-system-auditing](../z-more-stuff/appendix-X1-basic-system-auditing.md) for a list of commands I run at Debian and CentOS systems to learn more about them, plus bash scripts that will run all the commands and save a markdown-based report. Enjoy! 😀
+See [appendix-X1-basic-system-auditing](../z-more-stuff/appendix-X1-basic-system-auditing.md) for a list of commands I run at Debian and CentOS systems to learn more about them, plus bash scripts that will run all the commands and save a markdown-based report. And check out the companion video **[here](https://www.youtube.com/watch?v=1KEkceIvgh8)**. Enjoy! 😀
 
 ### TCP/IP Reference Links
 

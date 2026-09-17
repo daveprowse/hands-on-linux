@@ -4,6 +4,8 @@ When I sit down to a Linux system that I have not worked at yet I like to run a 
 
 This document shows each of those commands and provides a Bash script that will run all of them (minus `top`) and save a summary markdown file. ❣️
 
+> Note: The companion video can be found [here](https://www.youtube.com/watch?v=1KEkceIvgh8).
+
 ## Commands
 
 Here's the list of commands for a Debian system check:
