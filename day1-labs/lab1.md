@@ -167,6 +167,28 @@ Replace `22` with any port you want to inspect.
 > Note: We are not covering unix domain socket files here but you can view those with `ss -lx` or `lsof -U`.
 
 ---
+> ### SIDEBAR: Passwordless `sudo` 
+> While working in your lab you might want to set up "passwordless sudo". This way, you don't have to type the administrative password every time you use the `sudo` command. To accomplish this, do the following:
+>
+> - Create a new sudoers configuration file: 
+> 
+> ```console
+>     sudo visudo -f /etc/sudoers.d/dave
+> ```
+>
+> - Add the following line, modifying the username "dave" with your username:
+>
+> ```bash
+>    dave ALL=(ALL) NOPASSWD: ALL
+> ```
+>
+> You might instead choose to simply increase the `sudo` timeout. For example, you can increase the timeout to 30 minutes in the same file with the following: 
+> 
+> `Defaults timestamp_timeout=30` 
+> 
+> **SECURITY ALERT!** While these are okay for educational purposes in an *isolated* lab, they constitute a security risk, and therefore should not to be performed on actual work systems!
+
+---
 
 ### Quiz Question #1
 ```
