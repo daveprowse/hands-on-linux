@@ -30,7 +30,7 @@ Silly me! Sorry about that.
 ---
 
 ---------------------
-## HLNS Webinar 9-23-2026 Day 2
+## Day 2 &mdash; 9-23-2026
 Great session once again! 
 MS shared a great [link](<https://downloads.cisecurity.org/#/>). Lots of awesome Linux benchmarks there. 
 
