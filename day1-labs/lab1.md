@@ -543,7 +543,7 @@ There is an extra lab that makes use of `iperf` to check network performance. Se
 
 **Basic System Auditing**
 
-See [appendix-X1-basic-system-auditing](../z-more-stuff/appendix-X1-basic-system-auditing.md) for a list of commands I run at Debian and CentOS systems to learn more about them, plus bash scripts that will run all the commands and save a markdown-based report. And check out the companion video **[here](https://www.youtube.com/watch?v=1KEkceIvgh8)**. Enjoy! 😀
+See [appendix-X1-basic-system-analysis](../z-more-stuff/appendix-X1-basic-system-analysis.md) for a list of commands I run at Debian and CentOS systems to learn more about them, plus bash scripts that will run all the commands and save a markdown-based report. And check out the companion video **[here](https://www.youtube.com/watch?v=1KEkceIvgh8)**. Enjoy! 😀
 
 ### TCP/IP Reference Links
 
