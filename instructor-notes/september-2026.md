@@ -1,4 +1,6 @@
-## HLNS Webinar 9-22-2026
+# HLNS Webinar &mdash; September 22-23, 2026
+
+## Day 1 &mdash; 9-22-2026
 Great session everyone! :thumbsup: Sorry I couldn't get to Docker Networking!  Can't wait for tomorrow! :computer: :fire: 
 Let's wrap up some loose ends...
 
@@ -35,6 +37,9 @@ MS shared a great [link](<https://downloads.cisecurity.org/#/>). Lots of awesome
 Here's some of the stuff that was requested:
 
 ### SSH Tunneling (See image)
+
+![SSH-Tunneling](../images/ssh-tunneling.png)
+
 IMPORTANT! This is normally not secure. It can be done in a “relatively” secure way by using a “jump server” (hardened SSH box)
 
 Basic example is using email 
