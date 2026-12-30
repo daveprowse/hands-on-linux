@@ -6,11 +6,9 @@ This is the repository for the live webinar: *[Hands-On Linux Networking & Secur
 
 © Copyright -  Dave Prowse
 
-Website: https://prowse.tech
+Website: https://davescli.com 
 
-Discord Server (Hands-On Linux channel): https://discord.gg/Cqu3kpBBDk 
-
-> Note: If you have questions about any of the labs, post them at that Hands-on Linux channel!
+> Note: If you have questions about any of the labs, contact me at https://davescli.com/contact
 
 ---
 

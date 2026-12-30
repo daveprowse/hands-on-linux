@@ -163,19 +163,15 @@
 
 	Type `set ipv4.address 10.0.2.52/24`. This will set the original IP address that the system had before. If it asks, type "yes" to set the IP address to manual. 
 
-	!!! note
-		You can also abbreviate here. Instead of "remove" type "r", and instead of "set", type "s". Every character counts!
+	> Note: You can also abbreviate here. Instead of "remove" type "r", and instead of "set", type "s". Every character counts!
 
 - Save the configuration, activate it, and quit.
 
 	To save the configuration, simply type `save`. Then type `activate` to enable it. Finally, type `quit` to exit out of the shell.  At this point, our IP configuration should be back to what it was when we started Lab 3-7. 
 
 	The beauty of the nmcli shell is that we can do multiple operations like this without having to type "nmcli" every time, or specifying the network interface everytime, because the shell we opened is dedicated to the interface we specified in the beginning. 
-!!! note
-	For more information about nmcli use the `nmcli -h` and `man nmcli` commands. 
 
-	Also, see the following link:
-
-	https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/7/html/networking_guide/sec-configuring_ip_networking_with_nmcli
+> Note: For more information about nmcli use the `nmcli -h` and `man nmcli` commands. Also, see the following link:
+> https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/7/html/networking_guide/sec-configuring_ip_networking_with_nmcli
 
 ---

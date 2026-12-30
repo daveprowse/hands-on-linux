@@ -34,7 +34,7 @@ In this lab we'll work with the `ip a`, `ip neigh`, and `ping` commands. These a
 
    > Note: For help with the ip command type `ip --help`, and for more in-depth information, see the manual page `man ip`.
 
-   > Deep Dive! For an in-depth video and blog post about the ip command, see this link: https://prowse.tech/deep-dive-the-ip-command-in-linux/
+   > Deep Dive! For an in-depth video and blog post about the ip command, see this link: https://davescli.com/deep-dive-the-ip-command-in-linux/
 
 2. Now try the `ping` command. This tells us whether or not another system is "alive". Examples:
 
@@ -430,7 +430,7 @@ dig +short example.com
 curl -I http://example.com
 ```
 
-> Note: Also try `curl -I http://prowse.tech`
+> Note: Also try `curl -I http://davescli.com`
 
 `-I` — HEAD request only, returns headers without the body.
 
@@ -535,7 +535,7 @@ I've set up two Bash scripts for you that condense/automate what he have done in
 
 > Note: Also, check out the [Bash Shortcuts](../z-more-stuff/bash_shortcuts.md) document. Saves you time *and* energy!
 
-In addition, I built my own GUI-based network analysis tool for local systems called *Network Inquisition*. It's on GitHub [here](https://github.com/daveprowse/network-inquisition). Have fun and feel free to ask for new functionality in "Issues".
+In addition, I built my own GUI-based network analysis tool for local systems called *Network Inquisition*. It's on my website [here](https://davescli.com/Linux-Tools/network-inquisition/). Have fun and feel free to ask for new functionality in "Issues".
 
 **Network Performance**
 
@@ -543,7 +543,7 @@ There is an extra lab that makes use of `iperf` to check network performance. Se
 
 **Basic System Auditing**
 
-See [appendix-X1-basic-system-analysis](../z-more-stuff/appendix-X1-basic-system-analysis.md) for a list of commands I run at Debian and CentOS systems to learn more about them, plus bash scripts that will run all the commands and save a markdown-based report. And check out the companion video **[here](https://www.youtube.com/watch?v=1KEkceIvgh8)**. Enjoy! 😀
+See [appendix-X1-basic-linux-system-analysis](../z-more-stuff/appendix-X1-basic-linux-system-analysis.md) for a list of commands I run at Debian and CentOS systems to learn more about them, plus bash scripts that will run all the commands and save a markdown-based report. And check out the companion video **[here](https://www.youtube.com/watch?v=1KEkceIvgh8)**. Enjoy! 😀
 
 ### TCP/IP Reference Links
 
@@ -553,7 +553,7 @@ See [appendix-X1-basic-system-analysis](../z-more-stuff/appendix-X1-basic-system
 
 ### Deep Dive! The `ip` Command
 
-For an in-depth video and blog post about the ip command, see this link: https://prowse.tech/deep-dive-the-ip-command-in-linux/
+For an in-depth video and blog post about the ip command, see this link: https://davescli.com/deep-dive-the-ip-command-in-linux/
 
 ### OSI Reference Model links
 
